@@ -1,1 +1,3 @@
-Welcome to the blok-tech-team wiki!
+# Home 🏠
+
+Welcome to the blok-tech-team wiki! ✨
