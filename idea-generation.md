@@ -1,4 +1,4 @@
-## Concept
+## Concept 💡
 
 ## Takenverdeling / To Do's 🛠
 We hebben via een schets in kaart gebracht welke to do's we allemaal hebben. Deze to do's hebben we uiteindelijk verdeeld over het team.
