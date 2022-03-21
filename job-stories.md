@@ -1,4 +1,5 @@
 # Job Stories 💼
+We hebben bij ons concept en bij onze features meerdere Job Stories bedacht. Door deze Job Stories op te schrijven, ga je dieper nadenken over je functionaliteiten en kom je weer tot nieuwe ideeën. Ook steken hiermee je functionaliteiten uiteindelijk beter in elkaar.
 
 * **Wanneer ik** oud en eenzaam ben, **wil ik** een dier in het asiel vinden om mee op playdate te nemen, **zodat ik** een leuke dag heb.
 
