@@ -1,2 +1,2 @@
 ## Logboek 📖
-* [Meetings👩🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/meetings)
+* [Meetings👩🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/Meetings)
