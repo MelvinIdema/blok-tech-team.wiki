@@ -1,3 +1,5 @@
+# Idea Generation 🧠
+
 ## Concept 💡
 Ons concept is een applicatie die eenzame ouderen koppelt aan asieldieren voor een playdate. De gebruiker kan een hond uit het asiel voor één dag meenemen naar bijvoorbeeld het bos om hier samen te spelen. Zo is de oudere eenzame gebruiker niet meer zo eenzaam en wanneer de gebruiker de hond zó leuk vindt, kan hij de hond uiteindelijk adopteren. Dit zorgt er dus ook voor dat er minder dieren in het asiel komen te zitten.
 
