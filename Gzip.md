@@ -1,7 +1,9 @@
 # Gzip
 
-![gzipwel](https://user-images.githubusercontent.com/82580596/160115367-8b382c02-a9a0-4eb4-87fe-100c963c0183.jpg =x250)
-![gzipniet](https://user-images.githubusercontent.com/82580596/160115385-6090b1aa-93e1-4836-bcc2-2337f6a1444d.jpg =x250)
+### Zonder Gzip
+![gzipniet](https://user-images.githubusercontent.com/82580596/160115385-6090b1aa-93e1-4836-bcc2-2337f6a1444d.jpg)
+### Met Gzip
+![gzipwel](https://user-images.githubusercontent.com/82580596/160115367-8b382c02-a9a0-4eb4-87fe-100c963c0183.jpg)
 
 ## Waarom Gzip gebruiken?
 
