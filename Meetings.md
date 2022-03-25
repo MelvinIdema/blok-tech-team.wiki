@@ -9,3 +9,6 @@ We hebben Github ingesteld en gekoppeld met elkaar, zo kunnen we straks goed beg
 ### Vrijdag 25-03
 Heel de week hebben we natuurlijk contact met elkaar en werken we aan onze opdrachten, maar het is ook goed om elkaar in het echt te zien en spreken. Vrijdag hebben we ingepland om even echt op de HvA zelf samen te werken aan ons project. 
 
+
+We hebben een aantal open 
+
