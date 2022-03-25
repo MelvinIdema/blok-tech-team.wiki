@@ -10,5 +10,8 @@ We hebben Github ingesteld en gekoppeld met elkaar, zo kunnen we straks goed beg
 Heel de week hebben we natuurlijk contact met elkaar en werken we aan onze opdrachten, maar het is ook goed om elkaar in het echt te zien en spreken. Vrijdag hebben we ingepland om even echt op de HvA zelf samen te werken aan ons project. 
 
 
-We hebben een aantal open 
+We hebben een aantal open opdrachten voor ons zelf staan: het mvc system opstellen, gulpfile aanmaken en de README maken. Hier hebben wij een kleine verdeling voor gemaakt. Melvin gaat het mvc system opstellen, Bram en Sharon hebben de gulpfile gemaakt en Dana maakt de README af. Daarnaast helpen we elkaar waar we kunnen! Het is fijn dat we nu een beter overzicht hebben van wat we moeten doen en gedaan hebben. Zo kunnen we weer verder in het verdelen van taken. Hier kunnen we individueel aan verder en hebben we contact als dat nodig is.
+
+
+
 
