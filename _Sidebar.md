@@ -6,6 +6,7 @@
 * [Breakdown sketches✍🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/breakdown-sketches)
 
 ## Research 🤓
+* [#1 Gzip🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/Gzip)
 * [#5 Bundlers📂](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers)
 
 
