@@ -9,10 +9,9 @@ Het scheelt zó veel render tijd. Je pagina zal sneller inladen omdat de bestand
 
 Simpel gezegd haalt een minifier alle tabs, spaties, comments, en overige code uit een bestand en zet deze op 1 regel achter elkaar. Als je veel code hebt worden dit meerdere regels maar ga je alsnog van 1000 regels naar 3. Aan de ene kant is het natuurlijk goed om veel comments te schrijven als je samenwerkt of samen gaat werken. Dan kan je wat meer informatie geven aan je mede-nerds, maar voor de render tijd is het alleen maar negatief. Die extra regels zijn voor het web helemaal niet nodig. Een minifier haalt deze 'onzin' er dus voor je uit!
 
-Je kan een minifier voor je HTML, CSS en JavaScript gebruiken. Wij hebben ervoor gekozen om een minifier voor onze css bestanden te gebruiken en voor onze js bestanden. Zo kunnen we eigenlijk zoveel bestanden maken als we willen en overzicht houden waar wat in staat. Naast 2 minifiers gebruiken we ook de bundler Gulp, deze hebben een goede samenwerking! Voor meer informatie over bundlers zie de research van Dana hier.
+Je kan een minifier voor je HTML, CSS en JavaScript gebruiken. Wij hebben ervoor gekozen om een minifier voor onze css bestanden te gebruiken en voor onze js bestanden. Zo kunnen we eigenlijk zoveel bestanden maken als we willen en overzicht houden waar wat in staat. Naast 2 minifiers gebruiken we ook de bundler Gulp, deze hebben een goede samenwerking! Voor meer informatie over bundlers zie de research van Dana [hier](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers).
 
 ## Welke minifier kun je gebruiken?
-### CSS & JS Minfiers
 **Websites**
 
 Je hebt een aantal website waar je je code kan laten minifien, die kan je dan op het einde van je project toevoegen en dan heb je ook een kleiner css bestand. Maar dan wordt het lastig als je er later nog eens aan gaat zitten of als je in een team moet werken. Voor een eenmalig individueel project is het wel handig om te gebruiken zonder van alles te moeten installeren.
