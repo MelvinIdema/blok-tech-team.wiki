@@ -7,7 +7,7 @@
 
 ## Research 🤓
 * [#1 Gzip🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/Gzip)
-* [#2 Minify👶🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/minify)
+* [#2 Minify Assets👶🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/minify)
 * [#5 Bundlers📂](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers)
 
 
