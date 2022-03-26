@@ -1,6 +1,15 @@
 # Minify Assests 👶🏼
 **Author: Sharon**
 
+### Before:
+![before-minify](https://user-images.githubusercontent.com/94179710/160234538-a5150252-875c-4ac4-a0b7-8ddadb66b05d.png)
+
+### After:
+![after-minify](https://user-images.githubusercontent.com/94179710/160234551-aadad25d-e1b3-4bd0-bbeb-ba9173558b35.png)
+
+
+
+
 ## Waarom zou een Build Tool als Minify gebruiken?
 
 Het scheelt zó veel render tijd. Je pagina zal sneller inladen omdat de bestanden die je ge-minified heb, kleiner zijn. Het gaat niet om veel render tijd maar die paar tiende secondes maakt het toch wel net een klein beetje sneller en gebruikers willen zo snel als mogelijk bij hun doel komen. Zo'n kort mogelijke render tijd van je pagina is wenselijk voor nieuwe gebruikers maar ook voor de zoekmachine ranking. Hoe hoger je in de ranking staat hoe meer profijt je hebt. Dat betekent meer gebruikers en een betere gebruikerservaring.
