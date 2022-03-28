@@ -12,6 +12,16 @@ Heel de week hebben we natuurlijk contact met elkaar en werken we aan onze opdra
 
 We hebben een aantal open opdrachten voor ons zelf staan: het mvc system opstellen, gulpfile aanmaken en de README maken. Hier hebben wij een kleine verdeling voor gemaakt. Melvin gaat het mvc system opstellen, Bram en Sharon hebben de gulpfile gemaakt en Dana maakt de README af. Daarnaast helpen we elkaar waar we kunnen! Het is fijn dat we nu een beter overzicht hebben van wat we moeten doen en gedaan hebben. Zo kunnen we weer verder in het verdelen van taken. Hier kunnen we individueel aan verder en hebben we contact als dat nodig is.
 
+## Week 2 📆
+### Maandag 28-03 
+Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken en veel gedaan:
+
+* **Dana** heeft een begin gemaakt met de HTML pagina's die aan haar zijn toegewezen. Ook is hierbij de CSS ontwikkelt waardoor de pagina's overeenkomen met de vormgegeven wireframes. 
+* **Sharon** is begonnen met de pupple feature, hierbij zie je dus de honden. Ook zij is met CSS aan de slag gegaan.
+* **Bram** is bezig geweest met de backend, namelijk Mongoose opgezet. Hij heeft hier nog niet veel ervaring mee, dus hij is begonnen met de documentatie doorlezen. Hij heeft een schema gemaakt voor de de verschillende honden: je ziet hierbij de naam en leeftijd van de hond. 
+* **Melvin**
+* **Martin**
+
 
 
 
