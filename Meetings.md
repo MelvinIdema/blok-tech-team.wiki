@@ -14,7 +14,7 @@ We hebben een aantal open opdrachten voor ons zelf staan: het mvc system opstell
 
 ## Week 2 📆
 ### Maandag 28-03 
-Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken en veel gedaan:
+Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken op de HvA en de volgende opdrachten gedaan:
 
 * **Dana** heeft een begin gemaakt met de HTML pagina's die aan haar zijn toegewezen. Ook is hierbij de CSS ontwikkelt waardoor de pagina's overeenkomen met de vormgegeven wireframes. 
 * **Sharon** is begonnen met de pupple feature, hierbij zie je dus de honden. Ook zij is met CSS aan de slag gegaan. 
