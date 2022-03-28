@@ -15,11 +15,15 @@ Wanneer je begint met het invoerbestand (zoals app.js uit het voorbeeld hierbove
 
 Als je dit gedaan hebt, kun je de Dependency Graph packen of converten naar één bestand die de app kan gebruiken.
 
-## Gulp 🧃
-Voor ons project gaan we de bundler Gulp gebruiken. Met Gulp kun je jouw workflow automatiseren en verbeteren. Wij hebben gekozen voor Gulp omdat...
+## Populaire Bundlers 
 
-Andere bekende bundlers zijn onder andere Webpack, Browserify en FuseBox. Elke bundler heeft zo zijn eigen voordelen, deze heb ik op een rijtje gezet.
+Bekende bundlers zijn onder andere Gulp, Webpack, Browserify en FuseBox. Elke bundler heeft zo zijn eigen voordelen, deze heb ik op een rijtje gezet.
 
+### Gulp
+* Flexible: gebruik code in plaats van configuratie ➡️ gebruik alle Javascript om je file te maken ➡️ taken kunnen worden geschreven met eigen code of plug-ins.
+* Composable: schrijf gerichte en individuele taken en deel deze op in grotere 'operations'. Hiermee werk je snel en nauwkeurig, herhaling wordt verminderd.
+* Efficient: door Gulp-streams te gebruiken kun je tranformaties op je bestanden toepassen terwijl je je in het geheugen bevindt voordat er iets naar de schijf wordt geschreven, hierdoor wordt je bouwproces versneld. 
+ 
 ### Webpack voordelen
 * Het verwijdert automatisch de dependencies en neemt ze mee in de uiteindelijk bundle op basis van de Dependency Graph. 
 * Door middel van de features code splitting en lazy loading kun je sneller je website bouwen.
@@ -34,6 +38,9 @@ Andere bekende bundlers zijn onder andere Webpack, Browserify en FuseBox. Elke b
 * CSS wordt automatisch gesplitst en geoptimaliseerd
 * Filesystem caching.
 * De mogelijkheid om Babel te vervangen.
+
+## Keuze: Gulp 🧃
+Voor ons project gaan we de bundler Gulp gebruiken. Met Gulp kun je jouw workflow automatiseren en verbeteren.
 
 `const gulp = require('gulp');`
 Dit is gulp zelf, zorgt ervoor dat je bepaalde gulp functies kan runnen zoals gulp.task, gulp.watch, gulp.dest, etc. 
