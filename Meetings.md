@@ -17,13 +17,15 @@ We hebben een aantal open opdrachten voor ons zelf staan: het mvc system opstell
 Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken op de HvA en de volgende opdrachten gedaan:
 
 * **Dana** heeft een begin gemaakt met de HTML pagina's die aan haar zijn toegewezen. Ook is hierbij de CSS ontwikkelt waardoor de pagina's overeenkomen met de vormgegeven wireframes. 
-* **Sharon** is begonnen met de pupple feature, hierbij zie je dus de honden. Ook zij is met CSS aan de slag gegaan. 
+* **Sharon** is begonnen met de Pupple feature, hierbij zie je dus de honden. Ook zij is met CSS aan de slag gegaan. De footer is gemaakt en kan worden gebruikt met de styling die we bedacht hadden in onze wireflow. Hierbij heeft zij gebruik gemaakt van de icon-library van [Font Awesome](https://fontawesome.com/v4/icons/). Met de Pupple feature heeft zij voor nu een basis card gemaakt, later zal dit met andere code data ophalen uit de database om zo dynamische code op te halen.
 * **Bram** is bezig geweest met de backend, namelijk Mongoose opgezet. Hij heeft hier nog niet veel ervaring mee, dus hij is begonnen met de documentatie doorlezen. Hij heeft een schema gemaakt voor de de verschillende honden: je ziet hierbij de naam en leeftijd van de hond. 
 
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/94362031/160400592-d7d4a193-7292-4b86-a264-3d6f628ee326.png">
 
 * **Melvin** Melvin heeft merge conflicten opgelost, EJS structuur aangepast en hij is bezig met de login feature. 
 * **Martin** Martin is bezig geweest met het maken van de Info pagina in HTML/CSS
+
+Aan het einde heeft iedereen zijn/haar branch gemerged met de main en de laatste versie ge-pulled. We hadden een aantal kleine merge-conflicts maar die waren snel opgelost! Nu iedereen weer een up to date main heeft, kunnen we verder aan de nieuwe to-do's en zijn we vandaag echt een heel eind gekomen. Super goed op weg zijn we!
 
 
 
