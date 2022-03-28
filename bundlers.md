@@ -53,6 +53,8 @@ Is de clean CSS maar dan de JS variant. Dus ook hier wordt de Javascript zo comp
 `const autoprefixer = require('gulp-autoprefixer');`
 Soms als je je code op elke browser wilt kunnen openen, heb je een speciale regel code nodig zodat het 'compatible' is met een bepaalde browser. Autoprefixer zorgt ervoor dat die specifieke regel code automatisch wordt toegevoegd voor elke browser. 
 
+**We hebben uiteindelijk voor Gulp gekozen omdat een docent de tip gaf dat deze bundler erg vet is. We zijn de uitdaging uitgegaan en hebben Gulp toegepast in ons project!**
+
 **Author: Dana**
 
 ## Bronnen
