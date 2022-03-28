@@ -26,9 +26,14 @@ Andere bekende bundlers zijn onder andere Webpack, Browserify en FuseBox. Elke b
 * Ook door de improved long-term caching mechanism kun je gemakkelijk en snel je website bouwen.
 
 ### Browserify voordelen
+* Het is gemakkelijk te leren
+* Je hebt hierbij geen eigen CLI tools nodig om je dependencies te managen, dit zorgt voor gemakkelijke integratie met NPM.
+* Het heeft een automatische watch-and-build feature dat de stres verlicht van het bouwproces.
 
-
-Improved long-term caching mechanism allows you to build your project within a few seconds.
+### FuseBox voordelen
+* CSS wordt automatisch gesplitst en geoptimaliseerd
+* Filesystem caching.
+* De mogelijkheid om Babel te vervangen.
 
 
 **Author: Dana**
