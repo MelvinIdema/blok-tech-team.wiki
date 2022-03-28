@@ -23,7 +23,7 @@ Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken op de Hv
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/94362031/160400592-d7d4a193-7292-4b86-a264-3d6f628ee326.png">
 
 * **Melvin** Melvin heeft merge conflicten opgelost, EJS structuur aangepast en hij is bezig met de login feature. 
-* **Martin**
+* **Martin** Martin is bezig geweest met het maken van de Info pagina in HTML/CSS
 
 
 
