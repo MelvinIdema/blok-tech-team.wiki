@@ -21,6 +21,7 @@ Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken en veel 
 * **Bram** is bezig geweest met de backend, namelijk Mongoose opgezet. Hij heeft hier nog niet veel ervaring mee, dus hij is begonnen met de documentatie doorlezen. Hij heeft een schema gemaakt voor de de verschillende honden: je ziet hierbij de naam en leeftijd van de hond. 
 
 <img width="358" alt="image" src="https://user-images.githubusercontent.com/94362031/160400592-d7d4a193-7292-4b86-a264-3d6f628ee326.png">
+
 * **Melvin** Melvin heeft merge conflicten opgelost, EJS structuur aangepast en hij is bezig met de login feature. 
 * **Martin**
 
