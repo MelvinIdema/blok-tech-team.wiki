@@ -4,6 +4,7 @@
 * [Requirement List📄](https://github.com/MelvinIdema/blok-tech-team/wiki/requirement-list)
 * [Design🎨](https://github.com/MelvinIdema/blok-tech-team/wiki/design)
 * [Breakdown sketches✍🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/breakdown-sketches)
+* [Flow🚌](https://github.com/MelvinIdema/blok-tech-team/wiki/flow)
 
 ## Research 🤓
 * [#1 Gzip🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/Gzip)
