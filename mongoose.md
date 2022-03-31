@@ -1,6 +1,19 @@
 # Mongoose 🦢
 
-Voor dit project hebben wij Mongoose gebruikt om onze database structuur aan te geven met een schema.
+Voor dit project hebben wij Mongoose gebruikt. Het goeie van Mongoose is dat je niet meer veel extra code hoeft te schrijven omdat Mongoose dit voor je doet. 
+
+Bijvoorbeeld:
+```
+await db.collection('profiles').insertOne(addPerson, (err, item) => {
+
+ res.redirect(`/profile/${item.insertedId}`)
+})
+```
+Met deze code uit mijn eigen project zoekt hij naar de database naar 'profiles' en zoekt hij naar een profiel waarvan hij vervolgens weer het Id als profiel redirect.
+
+Door Mongoose toe te passen hoef je al deze extra code niet te schrijven want Mongoose doet dit voor je.   
+  
+Om onze database structuur aan te geven met een schema heb ik een model gemaakt met een structuur.
 
 <img width="1792" alt="pupple-schema" src="https://user-images.githubusercontent.com/94180118/160898894-de225713-449d-4984-b190-be17775edc96.png">
 
