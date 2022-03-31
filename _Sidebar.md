@@ -11,6 +11,7 @@
 * [#2 Minify Assets👶🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/minify)
 * [#5 Bundlers📂](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers)
 * [#11 Mongoose🦢](https://github.com/MelvinIdema/blok-tech-team/wiki/mongoose)
+* [#12 User Authentication👤](https://github.com/MelvinIdema/blok-tech-team/wiki/user-authentication)
 
 ## Project 💻
 * [Version Control✅](https://github.com/MelvinIdema/blok-tech-team/wiki/version-control)
