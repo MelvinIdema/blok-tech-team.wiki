@@ -12,6 +12,12 @@
 * [#5 Bundlers📂](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers)
 * [#11 Mongoose🦢](https://github.com/MelvinIdema/blok-tech-team/wiki/mongoose)
 
+## Project 💻
+* [Version Control✅](https://github.com/MelvinIdema/blok-tech-team/wiki/version-control)
+* [Command Line👨🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/command-line)
+* [Deployment🔄](https://github.com/MelvinIdema/blok-tech-team/wiki/deployment)
+* [Code Editor⌨️](https://github.com/MelvinIdema/blok-tech-team/wiki/code-editor)
+
 
 ## Logboek 📖
-* [Meetings👩🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/Meetings)
+* [Meetings💬](https://github.com/MelvinIdema/blok-tech-team/wiki/Meetings)
