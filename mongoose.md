@@ -6,3 +6,5 @@ Voor dit project hebben wij Mongoose gebruikt om onze database structuur aan te 
 
 Hierboven is een screenshot te zien van onze model met een schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. 
 
+**Author: Bram**
+
