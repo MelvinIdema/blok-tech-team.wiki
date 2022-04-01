@@ -4,12 +4,22 @@ Voor dit project hebben wij Mongoose gebruikt. Het goeie van Mongoose is dat je 
 
 Bijvoorbeeld:
 ```
+let addPerson = {
+    slug: slug(req.body.name),
+    name: req.body.name,
+    selecthobby: req.body.selecthobby,
+    region: req.body.region,
+    age: req.body.age,
+    lon: req.body.lon,
+    lan: req.body.lan
+};
+
 await db.collection('profiles').insertOne(addPerson, (err, item) => {
 
  res.redirect(`/profile/${item.insertedId}`)
 })
 ```
-Met deze code uit mijn eigen project zoekt hij in de database naar 'profiles' en zoekt hij naar een profiel waarvan hij vervolgens weer het Id als profiel redirect.
+Met deze code uit mijn eigen project zoekt hij naar de database 'profiles' waarvan hij het persoon teruggeeft in de url en deze ook meteen redirected.
 
 Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit de database te halen niet te schrijven, want Mongoose doet dit voor je.
 
