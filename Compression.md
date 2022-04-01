@@ -21,15 +21,15 @@ Bestanden zippen is een goed manier om je site sneller te maken, omdat er minder
 
 **
 
-`var compression = require('compression')
-var express = require('express')
+`const compression = require('compression')
+const express = require('express')
  
-var app = express()
+const app = express()
  
-// compress all responses
+// compress all responses▼
 app.use(compression())
  
-// add all routes`
+// routes ▼`
 
 
 
@@ -37,3 +37,4 @@ app.use(compression())
 
 ## Bronnen 💧
 https://betterexplained.com/articles/how-to-optimize-your-site-with-gzip-compression/
+https://www.npmjs.com/package/compression
