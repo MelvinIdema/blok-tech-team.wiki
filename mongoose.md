@@ -9,7 +9,7 @@ await db.collection('profiles').insertOne(addPerson, (err, item) => {
  res.redirect(`/profile/${item.insertedId}`)
 })
 ```
-Met deze code uit mijn eigen project zoekt hij naar de database naar 'profiles' en zoekt hij naar een profiel waarvan hij vervolgens weer het Id als profiel redirect.
+Met deze code uit mijn eigen project zoekt hij in de database naar 'profiles' en zoekt hij naar een profiel waarvan hij vervolgens weer het Id als profiel redirect.
 
 Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit de database te halen niet te schrijven, want Mongoose doet dit voor je.
 
