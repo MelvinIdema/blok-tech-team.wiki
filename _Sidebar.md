@@ -7,7 +7,7 @@
 * [Breakdown sketches✍🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/breakdown-sketches)
 
 ## Research 🤓
-* [#1 Gzip🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/Gzip)
+* [#1 Compression🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/compression)
 * [#2 Minify Assets👶🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/minify)
 * [#5 Bundlers📂](https://github.com/MelvinIdema/blok-tech-team/wiki/bundlers)
 * [#11 Mongoose🦢](https://github.com/MelvinIdema/blok-tech-team/wiki/mongoose)
