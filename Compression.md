@@ -13,13 +13,13 @@ Bestanden zippen is een goed manier om je site sneller te maken, omdat er minder
 
 *Npm install command*
 
-`npm install compression`
+```npm install compression```
 
 *API*
 
-`const compression = require('compression')`
+```const compression = require('compression')```
 
-**
+*express/connect*
 
 ```const compression = require('compression')
 
