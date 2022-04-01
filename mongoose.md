@@ -29,7 +29,7 @@ Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit d
 - `Model.updateMany()`
 - `Model.updateOne()`
 
-Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Door bijvoorbeeld `Model.findOne()` 
+Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Door bijvoorbeeld `Model.findOne()` vragen wij in het voorbeeld hieronder 
   
 ## Database structure
 
