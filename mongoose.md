@@ -47,7 +47,7 @@ Om onze database structuur aan te geven met een schema heb ik een model gemaakt 
 
 <img width="1792" alt="pupple-schema" src="https://user-images.githubusercontent.com/94180118/160898894-de225713-449d-4984-b190-be17775edc96.png">
 
-Hierboven is een screenshot te zien van onze model met een schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. Ook hebben wij een `object` met een lon en lat die weer gebruik maken. van een `String`. Voor nu gebruiken wij alleen deze datatypes maar er zijn er nog veel meer die je kan gebruiken. 
+Hierboven is een screenshot te zien van onze model met een schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. Ook hebben wij een `object` met een lon en lat die weer gebruik maakt van een `String`. Voor nu gebruiken wij alleen deze datatypes maar er zijn er nog veel meer die je kan gebruiken. 
 
 Hieronder staan ze in een lijstje:
 
