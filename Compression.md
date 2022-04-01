@@ -39,6 +39,7 @@ app.use(compression())
 ## Hoe check je of er ook echt compression gebruikt wordt? ✅
 
 ![compressioncheck](https://user-images.githubusercontent.com/82580596/160115385-6090b1aa-93e1-4836-bcc2-2337f6a1444d.jpg)
+<img width="838" alt="compression check" src="https://user-images.githubusercontent.com/82580596/161251877-05414bab-d25f-408b-a734-4858f7e6caf3.png">
 
 **Author: Martin**
 
