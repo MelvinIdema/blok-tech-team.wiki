@@ -39,5 +39,16 @@ Om onze database structuur aan te geven met een schema heb ik een model gemaakt 
 
 Hierboven is een screenshot te zien van onze model met een schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. 
 
+- `String`
+- `Number`
+- `Date`
+- `Buffer`
+- `Boolean`
+- `Mixed`
+- `ObjectId`
+- `Array`
+- `Decimal128`
+- `Map`
+
 **Author: Bram**
 
