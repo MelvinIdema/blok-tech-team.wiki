@@ -21,7 +21,8 @@ Bestanden zippen is een goed manier om je site sneller te maken, omdat er minder
 
 *Express/connect*
 
-```const compression = require('compression')
+```
+const compression = require('compression')
 
 const express = require('express')
  
