@@ -11,7 +11,23 @@ await db.collection('profiles').insertOne(addPerson, (err, item) => {
 ```
 Met deze code uit mijn eigen project zoekt hij naar de database naar 'profiles' en zoekt hij naar een profiel waarvan hij vervolgens weer het Id als profiel redirect.
 
-Door Mongoose toe te passen hoef je al deze extra code niet te schrijven want Mongoose doet dit voor je.   
+Door Mongoose toe te passen hoef je al deze extra code om iets aan de database te vragen niet te schrijven, want Mongoose doet dit voor je.
+
+- `Model.deleteMany()`
+- `Model.deleteOne()`
+- `Model.find()`
+- `Model.findById()`
+- `Model.findByIdAndDelete()`
+- `Model.findByIdAndRemove()`
+- `Model.findByIdAndUpdate()`
+- `Model.findOne()`
+- `Model.findOneAndDelete()`
+- `Model.findOneAndRemove()`
+- `Model.findOneAndReplace()`
+- `Model.findOneAndUpdate()`
+- `Model.replaceOne()`
+- `Model.updateMany()`
+- `Model.updateOne()`
   
 ## Database structure
 
