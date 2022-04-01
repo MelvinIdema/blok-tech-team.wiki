@@ -40,6 +40,16 @@ app.use(compression())
 
 <img width="838" alt="compression check" src="https://user-images.githubusercontent.com/82580596/161251877-05414bab-d25f-408b-a734-4858f7e6caf3.png">
 
+## Grote bestand met en zonder compression
+
+**Zonder Compression**
+<img width="798" alt="zondercompression" src="https://user-images.githubusercontent.com/82580596/161252836-aa85ed10-6941-48b9-ad17-4e9a2768dcdc.png">
+
+**Met Compression**
+<img width="798" alt="metcompression" src="https://user-images.githubusercontent.com/82580596/161252894-4168e071-faa7-4dcb-8b03-1837bbf28efc.png">
+
+
+
 **Author: Martin**
 
 ## Bronnen 💧
