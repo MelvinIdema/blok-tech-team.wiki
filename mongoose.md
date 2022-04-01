@@ -13,6 +13,8 @@ Met deze code uit mijn eigen project zoekt hij naar de database naar 'profiles' 
 
 Door Mongoose toe te passen hoef je al deze extra code niet te schrijven want Mongoose doet dit voor je.   
   
+## Database structure
+
 Om onze database structuur aan te geven met een schema heb ik een model gemaakt met een structuur.
 
 <img width="1792" alt="pupple-schema" src="https://user-images.githubusercontent.com/94180118/160898894-de225713-449d-4984-b190-be17775edc96.png">
