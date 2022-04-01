@@ -28,8 +28,11 @@ Vandaag is week 2 van start gegaan. We hebben in de ochtend afgesproken op de Hv
 Aan het einde heeft iedereen zijn/haar branch gemerged met de main en de laatste versie ge-pulled. We hadden een aantal kleine merge-conflicts maar die waren snel opgelost! Nu iedereen weer een up to date main heeft, kunnen we verder aan de nieuwe to-do's en zijn we vandaag echt een heel eind gekomen. Super goed op weg zijn we!
 
 
-### Vrijdag 31-03
+### Donderdag 31-03
 Vandaag zijn we weer samen gekomen op de HvA om aan ons project te werken. We zijn voornamelijk bezig met onze eigen to do's en alles met elkaar mergen. Tot nu toe gaat het nog steeds goed en zijn we aardig op weg. Aankomende zondagavond is alweer de deadline voor het project, dus we zijn nu de laatste dingen aan het afvinken!
+
+### Vrijdag 01-04
+Vandaag is eigenlijk de dag om samen in 'real life' nog even alle laatste dingen door te voeren en samen door te nemen. Zondag is de deadline en we lopen goed op schema! Laatste taken als code doornemen, backend dingetjes als informatie ophalen uit de database en de wiki bijwerken.
 
 
 
