@@ -33,7 +33,7 @@ Vandaag zijn we weer samen gekomen op de HvA om aan ons project te werken. We zi
 ### Vrijdag 01-04
 We zijn al weer aan het eind van deze week. Vandaag is eigenlijk de dag om samen in 'real life' nog even alle laatste dingen door te voeren en samen door te nemen. Zondag is de deadline en we lopen goed op schema! Laatste taken als code doornemen, backend dingetjes als informatie ophalen uit de database en de wiki bijwerken zijn we vandaag aan het fixen. Verder zullen we dit weekend nog een Teams meeting inplannen waarin we nogmaals de laatste dingen met elkaar zullen doornemen. 
 
-https://media.giphy.com/media/dSetNZo2AJfptAk9hp/giphy.gif
+![teamwork-giphy](https://user-images.githubusercontent.com/94362031/161252839-9ba544da-e1ee-4113-a5f4-00b83d59b940.gif)
 
 
 
