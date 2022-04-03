@@ -11,7 +11,8 @@ We hebben ook met Mongoose een schema gemaakt en hieruit kunnen we met weinig co
 
 ### Resultaat
 ![Schermafbeelding 2022-04-03 om 8 36 49 PM](https://user-images.githubusercontent.com/94179710/161442987-dc9e1e3b-3d91-47da-82e9-ec610de0b5e6.png)
-![Schermafbeelding 2022-04-03 om 8 38 44 PM](https://user-images.githubusercontent.com/94179710/161443023-99513785-f352-47b9-9099-58fce90d9605.png)
+![Schermafbeelding 2022-04-03 om 8 39 48 PM](https://user-images.githubusercontent.com/94179710/161443067-3ee8dfb4-3f01-4c4d-a578-e77c8bf59849.png)
+
 
 
 ## Appointment feature
