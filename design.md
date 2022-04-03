@@ -1,17 +1,12 @@
 # Design 🎨
 
 ## Wireframes LoFi 📱
-Als eerst hebben we gezamenlijk LoFi wireframes ontworpen. Dit is even in een schets hoe we denken dat we onze pagina's zullen gaan maken, indelen en prioriteren. De volgende stap is de wireflow.
+Als eerst hebben we gezamenlijk LoFi wireframes ontworpen, we hebben dit op papier gemaakt met fineliners en markers. Dit is hoe we denken dat we onze pagina's zullen gaan maken, indelen en prioriteren. De volgende stap is de wireflow --> bekijk onze [wireflow](https://github.com/MelvinIdema/blok-tech-team/wiki/flow)🔁.
 
 ![SwiftScan 21 mrt  2022 17 14](https://user-images.githubusercontent.com/94362031/159700871-4eca1078-eda1-4c64-88ed-00546f1bd851.jpg)
 
-## Wireflow 🔀
-In de wireflow willen we in kaart brengen hoe de flow in onze app zal verlopen voor de gebruiker. Aan de rode lijntjes is te zien waar je heen gaat als je op een knop klikt. Hierna gaan we aan de slag met de HiFi wireframes!
-
-![wireflow](https://user-images.githubusercontent.com/94362031/159702275-083f793f-38e8-4075-be3f-a6108ca17cd5.jpg)
-
 ## Design 🎨
-Voor het design hebben we geëxperimenteerd met verschillende kleuren en vormen. Als eerst hebben we gekeken naar kleur; welke kleur past goed bij een app voor ouderen en honden? Als eerst wilde we met paars aan de slag, maar uiteindelijk vonden we hiermee de interface toch net wat te donker. Vervolgens kwamen we op roze/rood, maar dit kwam weer iets te vrouwelijk over. Om deze reden hebben we uiteindelijk voor oranje gekozen met een verloop! Met het gekozen ontwerp hebben we een eerste versie gemaakt van de HiFi wireframes.
+Voor het design van de HiFi wireframes hebben we geëxperimenteerd met verschillende kleuren en vormen. We hebben verschillende app designs bekeken als inspiratie. Als eerst hebben we gekeken naar kleur; welke kleur past goed bij een app voor ouderen en honden? In eerste instantie wilde we met paars aan de slag, maar uiteindelijk vonden we hiermee de interface toch wat donker worden. Vervolgens kwamen we op roze/rood, maar dit kwam naar ons idee weer iets te vrouwelijk over. Om deze reden hebben we uiteindelijk voor oranje gekozen met een verloop, wat voor ons gevoel bij iedere gebruiker van onze doelgroep past. Met het gekozen ontwerp hebben we een eerste versie gemaakt van de HiFi wireframes.
 
 **Onderzoek**
 
