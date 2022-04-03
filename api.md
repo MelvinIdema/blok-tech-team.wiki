@@ -27,7 +27,7 @@ Hierboven is de code te zien voor het inladen van de map, het werkt als volgt:
 
 - Hierna geven we nog waarden mee, zoals bijvoorbeeld het maximum hoever de gebruiker kan zoomen, en het id om de map te stylen (bijvoorbeeld dark mode of een satelliet beeld). Dit kan je zelf nog verder customizen.
 
-- En als laatste zetten we het standaard punt waar de map naar moet kijken door de `map` const weer aan te roepen met `addto()`.
+- En als laatste zetten we het standaard punt waar de map naar moet kijken door de `map` const weer aan te roepen met de `addto();`.
 
 ```
 /* Set marker at lat en lon */
