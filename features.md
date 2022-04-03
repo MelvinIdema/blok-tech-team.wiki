@@ -9,4 +9,10 @@ Onze app matched ouderen met honden uit een asiel. Hiervoor hebben wij een aanta
 
 We hebben ook met Mongoose een schema gemaakt en hieruit kunnen we met weinig code alle informatie ophalen uit de database. We hebben dit een soort van verdeeld over 2 pagina's. De pupple cards pagina en de info pagina. Hier halen we weer meer informatie op uit de database om zo dynamische code op te halen. Hierdoor kunnen we ook verder met de appointment feature omdat we van 11 honden alle informatie weten en deze kunnen ophalen
 
+### Resultaat
+![Schermafbeelding 2022-04-03 om 8 36 49 PM](https://user-images.githubusercontent.com/94179710/161442987-dc9e1e3b-3d91-47da-82e9-ec610de0b5e6.png)
+
+![Schermafbeelding 2022-04-03 om 8 37 10 PM](https://user-images.githubusercontent.com/94179710/161442989-84f54ba3-78fc-43d1-924d-08b49c53bf18.png)
+
+
 ## Appointment feature
