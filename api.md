@@ -48,4 +48,4 @@ function setMarker(position) {
 }
 ```
 
-Met de volgende code geven wij de markers aan die op de map gezet worden. Die van de hond die uit de database word gehaald, en die van de gebruiker die met 
+Met de volgende code geven wij de markers aan die op de map worden gezet. Die van de hond met de `lat` en `lon` uit de database, en die van de gebruiker die word opgehaald met geolocation vanuit de browser.
