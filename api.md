@@ -36,7 +36,7 @@ L.marker([latitude, longitude], 13)
   .bindPopup(`${dogsName} locatie`)
   .openPopup();
 
-/* Set market for current location */
+/* Set marker for current location */
 if (navigator.geolocation) {
   navigator.geolocation.getCurrentPosition(setMarker);
 }
@@ -49,3 +49,9 @@ function setMarker(position) {
 ```
 
 Met de volgende code geven wij de markers aan die op de map worden gezet. Die van de hond met de `lat` en `lon` uit de database, en die van de gebruiker die word opgehaald met geolocation vanuit de browser.
+
+- Het bovenste stukje code zet op de plaats waar de map word ingeladen en marker neer met de locatie van de hond. Deze `[latitude, longitude]` zijn hetzelfde als die van waar de map word ingeladen zodat de map altijd start bij de locatie van de hond. Hierbij word de marker aan de map toegevoegd, word er een popup gemaakt met de naam van de hond en word de popup op open gezet met de `.openPopup();` zonder dit stukje zou de popup dus niet automatisch openen.
+
+- Voor het tweede stukje is er een if statement die kijkt of geolocation is aangezet en zo ja, dan voert hij de `setMarker()` functie uit. 
+
+- Het laatste stukje is de `setMarker()` functie. Deze functie zet een marker neer op jouw `lat` en `lon` die hij heeft opgehaald met geolocation. Daarna voegt hij de marker weer toe aan de map en zet hij er een popup bij. 
