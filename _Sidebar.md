@@ -17,7 +17,6 @@
 * [API🗺](https://github.com/MelvinIdema/blok-tech-team/wiki/api)
 * [Features✨](https://github.com/MelvinIdema/blok-tech-team/wiki/features)
 * [MVC⚙️](https://github.com/MelvinIdema/blok-tech-team/wiki/mvc)
-* [Version Control✅](https://github.com/MelvinIdema/blok-tech-team/wiki/version-control)
 * [Command Line👨🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/command-line)
 * [Deployment🔄](https://github.com/MelvinIdema/blok-tech-team/wiki/deployment)
 * [Code Editor⌨️](https://github.com/MelvinIdema/blok-tech-team/wiki/code-editor)
