@@ -7,7 +7,7 @@ Voor ons concept wilden wij een map hebben waar de eenzame ouderen hun hond op z
 ```
 /* eslint-disable */
 
-/* Init leaflet map with the latlng */
+/* Init leaflet map with the lat en lon */
 const map = L.map('map').setView([latitude, longitude], 13);
 L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token={accessToken}',
   {
@@ -18,6 +18,34 @@ L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_toke
     accessToken: 'your.mapbox.access.token',
   }
 ).addTo(map);
+```
+Hierboven is de code te zien voor het inladen van de map het werkt als volgt: 
+
+- Hierbij maken we eerst een variabel met daarin de lon, lat en 13. Dit kan je zien als horizontaal, verticaal en dan hoever hij is ingezoomd de hoogte dus.
+
+- Daarna laden we de api key in, voor nu heb deze even teruggezet naar de standaard key want ik wil niet dat iedereen mijn key zo gaat gebruiken. :)
+
+- Hierna geven we nog waarden mee, zoals bijvoorbeeld het maximum hoever de gebruiker kan zoomen, en het id om de map te stylen (bijvoorbeeld dark mode of een satelliet beeld). Dit kan je zelf nog verder customizen.
+
+- En als laatste zetten we het standaard punt waar de map naar moet kijken door de `map` const weer aan te roepen met `addto()`.
 
 ```
+/* Set marker at lat en lon */
+L.marker([latitude, longitude], 13)
+  .addTo(map)
+  .bindPopup(`${dogsName} locatie`)
+  .openPopup();
 
+/* Set market for current location */
+if (navigator.geolocation) {
+  navigator.geolocation.getCurrentPosition(setMarker);
+}
+
+function setMarker(position) {
+  L.marker([position.coords.latitude, position.coords.longitude], 13)
+    .addTo(map)
+    .bindPopup(`Jouw locatie`);
+}
+```
+
+Met de volgende code geven wij de markers aan die op de map gezet worden. Die van de hond die uit de database word gehaald, en die van de gebruiker die met 
