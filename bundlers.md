@@ -40,7 +40,7 @@ Bekende bundlers zijn onder andere Gulp, Webpack, Browserify en FuseBox. Elke bu
 * De mogelijkheid om Babel te vervangen.
 
 ## Keuze: Gulp 🧃
-Voor ons project gaan we de bundler Gulp gebruiken. Met Gulp kun je jouw workflow automatiseren en verbeteren.
+Voor ons project gaan we de bundler **Gulp** gebruiken. Met Gulp kun je jouw workflow automatiseren en verbeteren. Hoe werkt dit? Hieronder staan een aantal regels code die wij toepassen in ons project.
 
 `const gulp = require('gulp');`
 Dit is gulp zelf, zorgt ervoor dat je bepaalde gulp functies kan runnen zoals gulp.task, gulp.watch, gulp.dest, etc. 
@@ -64,7 +64,7 @@ Soms als je je code op elke browser wilt kunnen openen, heb je een speciale rege
 
 **Author: Dana**
 
-## Bronnen
+## Bronnen 💧
 * https://enlear.academy/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
 * https://www.freecodecamp.org/news/lets-learn-how-module-bundlers-work-and-then-write-one-ourselves-b2e3fe6c88ae/
 * https://gulpjs.com/
