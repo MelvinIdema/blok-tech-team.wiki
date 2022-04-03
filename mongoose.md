@@ -19,7 +19,7 @@ await db.collection('profiles').insertOne(addPerson, (err, item) => {
  res.redirect(`/profile/${item.insertedId}`)
 })
 ```
-Met deze code uit mijn eigen project zoekt hij naar de database 'profiles' waarvan hij het persoon teruggeeft in de url en deze ook meteen redirected.
+Dit is code die ik in mijn eigen project heb gebruikt. Dit is standaard gedaan met MongoDB en niet met Mongoose. Met deze code zoekt hij naar de database 'profiles' waarvan hij het persoon teruggeeft in de url en deze ook meteen redirected.
 
 Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit de database te halen niet te schrijven, want Mongoose doet dit voor je.
 
