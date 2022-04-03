@@ -22,6 +22,7 @@ Ook bij deze feature halen we gegevens op uit de database met hulp van een Mongo
 ![Schermafbeelding 2022-04-03 om 8 44 46 PM](https://user-images.githubusercontent.com/94179710/161443238-093270e2-7456-45ed-91e8-47c8abd75508.png)
 
 Om de gegevens te laten zien halen we het op net als bij de Pupple feature. De afspraak moet ook bevestigd worden, dit doen we door een confirm functie. Hiermee zeggen we eigenlijk dat de dag en tijd moeten worden opgeslagen en verstuurd worden naar de pagina met alle geplande afspraken. Met een create function 'updaten' we eigenlijk de pagina met een nieuwe 'confirm'
+
 -> alle code kun je in onze repo vinden!
 
  
