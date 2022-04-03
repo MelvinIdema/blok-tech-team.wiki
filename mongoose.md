@@ -19,9 +19,24 @@ await db.collection('profiles').insertOne(addPerson, (err, item) => {
  res.redirect(`/profile/${item.insertedId}`)
 })
 ```
-Dit is code die ik in mijn eigen project heb gebruikt. Dit is standaard gedaan met MongoDB en niet met Mongoose. Met deze code zoekt hij naar de database 'profiles' waarvan hij het persoon teruggeeft in de url en deze ook meteen redirected.
+Dit is code die ik in mijn eigen project heb gebruikt. Dit is standaard gedaan met MongoDB en niet met Mongoose. Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit de database te halen niet te schrijven, want Mongoose doet dit voor je.
 
-Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit de database te halen niet te schrijven, want Mongoose doet dit voor je.
+```
+const Pupple = require('./../models/Pupple.js');
+
+async function cards(req, res) {
+  const pupples = await Pupple.find({});
+  const randomPupple = Math.floor(Math.random() * pupples.length);
+
+  return res.render('pupplecards', {
+    pupple: pupples[randomPupple],
+  });
+}
+```
+
+Dit is code uit ons groepsproject, waarbij wij een Mongoose schema hebben gebruikt. Het handige hiervan was dat we direct konden specificeren wat we op wilde halen met Mongoose. Hierbij konden we bijvoorbeeld met `const pupples = await Pupple.find({});` direct zoeken naar pupples in de database.
+
+## Queries
 
 - `Model.deleteMany()`
 - `Model.deleteOne()`
@@ -39,7 +54,7 @@ Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit d
 - `Model.updateMany()`
 - `Model.updateOne()`
 
-Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Hoewel deze functies er zijn hebben wij ze niet echt hergebruikt in ons project.
+Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Hoewel deze functies er zijn hebben wij ze echter niet echt hergebruikt in ons project.
   
 ## Database structure 📊
 
