@@ -5,6 +5,7 @@
 * [Design🎨](https://github.com/MelvinIdema/blok-tech-team/wiki/design)
 * [Flow🚌](https://github.com/MelvinIdema/blok-tech-team/wiki/flow)
 * [Breakdown sketches✍🏼](https://github.com/MelvinIdema/blok-tech-team/wiki/breakdown-sketches)
+* [Features✨](https://github.com/MelvinIdema/blok-tech-team/wiki/features)
 
 ## Research 🤓
 * [#1 Compression🤐](https://github.com/MelvinIdema/blok-tech-team/wiki/compression)
@@ -15,7 +16,6 @@
 
 ## Project 💻
 * [API🗺](https://github.com/MelvinIdema/blok-tech-team/wiki/api)
-* [Features✨](https://github.com/MelvinIdema/blok-tech-team/wiki/features)
 * [MVC⚙️](https://github.com/MelvinIdema/blok-tech-team/wiki/mvc)
 * [Command Line👨🏽‍💻](https://github.com/MelvinIdema/blok-tech-team/wiki/command-line)
 * [Deployment🔄](https://github.com/MelvinIdema/blok-tech-team/wiki/deployment)
