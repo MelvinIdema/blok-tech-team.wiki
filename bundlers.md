@@ -43,21 +43,27 @@ Bekende bundlers zijn onder andere Gulp, Webpack, Browserify en FuseBox. Elke bu
 Voor ons project gaan we de bundler **Gulp** gebruiken. Met Gulp kun je jouw workflow automatiseren en verbeteren. Hoe werkt dit? Hieronder staan een aantal regels code die wij toepassen in ons project.
 
 `const gulp = require('gulp');`
+
 Dit is gulp zelf, zorgt ervoor dat je bepaalde gulp functies kan runnen zoals gulp.task, gulp.watch, gulp.dest, etc. 
 
 `const concat = require('gulp-concat');`
+
 Zorgt ervoor dat alles wat wij minifien en samenvoegen, dit wordt uitgesorteerd tot 1 bestand --> style.min.css en script.min.js
 
 `const nodemon = require('gulp-nodemon');`
+
 Zorgt ervoor dat de nodemon en gulp samen kunnen starten. Door gulp kun je nodemon en gulp tegelijk starten zonder twee losse commands te hoeven uitvoeren. Het gaat in één keer.
 
 `const cleanCSS = require('gulp-clean-css');`
+
 Zorgt ervoor dat de CSS zo compact mogelijk gemaakt wordt, met name verwijderen van witruimte etc. De CSS wordt één regel, door deze minified file in te laden laad de website een stuk sneller dan wanneer je alles los in de CSS hebt staan.
 
 `const uglify = require('gulp-uglify');`
+
 Is de clean CSS maar dan de JS variant. Dus ook hier wordt de Javascript zo compact mogelijk gemaakt en komt alles op één regel.
 
 `const autoprefixer = require('gulp-autoprefixer');`
+
 Soms als je je code op elke browser wilt kunnen openen, heb je een speciale regel code nodig zodat het 'compatible' is met een bepaalde browser. Autoprefixer zorgt ervoor dat die specifieke regel code automatisch wordt toegevoegd voor elke browser. 
 
 **We hebben uiteindelijk voor Gulp gekozen omdat een docent de tip gaf dat deze bundler erg vet is. We zijn de uitdaging uitgegaan en hebben Gulp toegepast in ons project!**
