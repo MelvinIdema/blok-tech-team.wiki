@@ -35,6 +35,9 @@ We zijn al weer aan het eind van deze week. Vandaag is eigenlijk de dag om samen
 
 ![teamwork-giphy](https://user-images.githubusercontent.com/94362031/161252839-9ba544da-e1ee-4113-a5f4-00b83d59b940.gif)
 
+### Zondag 03-04
+Vanavond hebben we een laatste meeting gehad met het hele team. In deze meeting hebben we nog een paar laatste kleine to-do's verdeeld, de code doorgelopen en de wiki geupdate. Alles is nu klaar voor de deadline van vanavond! 💪🏼
+
 
 
 
