@@ -19,7 +19,7 @@ L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_toke
   }
 ).addTo(map);
 ```
-Hierboven is de code te zien voor het inladen van de map het werkt als volgt: 
+Hierboven is de code te zien voor het inladen van de map, het werkt als volgt: 
 
 - Hierbij maken we eerst een variabel met daarin de lon, lat en 13. Dit kan je zien als horizontaal, verticaal en dan hoever hij is ingezoomd de hoogte dus.
 
