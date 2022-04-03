@@ -1,6 +1,54 @@
 # Features
 Onze features in het kort!
 ## User feature
+Vrijwel elke app begint met een feature om een account te kunnen aanmaken. Zo ook onze app. Deze feature hebben wij de `User` feature genoemd. Je kunt een User aanmaken door jezelf te registeren. Je kunt een User bekijken op de account pagina. En je (zou ook kunnen) kunt ook je User aanpassen op die Account pagina. 
+
+Het inloggen maakt gebruik van Session Cookies en BCrypt om de wachtwoorden te cashen. 
+
+```js
+  // Pakt de gebruiker uit de database
+  const dbUser = await User.findOne({ username: user.username });
+
+  // Checkt of de wachtwoorden overeenkomen
+  if (!dbUser || !bcrypt.compareSync(user.password, dbUser.password)) {
+    return res.render('login');
+  }
+
+  // Zo ja, dan maakt het een Session aan met het ID van de gebruiker en de gebruikersnaam.
+  req.session.user = {
+    id: dbUser._id,
+    username: dbUser.username,
+  };
+```
+
+Het registreren werkt zoals elke ander feature
+
+```js
+
+const user = {
+      name: register.name,
+      avatar: register.avatar,
+      phone: register.phone,
+      age: isNaN(register.age) ? 0 : register.age,
+      mobility: register.mobility,
+      username: register.username,
+      password: register.password,
+    };
+
+    // Slaat de gebruiker op in de database
+    const dbUser = new User(user);
+    await dbUser.save();
+
+    // Maakt een Session aan met de gebruiker zodat de gebruiker gelijk is ingelogd.
+    req.session.user = {
+      id: dbUser._id,
+      username: dbUser.username,
+    };
+```
+
+En de gebruiker kan haar profiel bekijken op de account pagina:
+
+![Schermafbeelding 2022-04-03 om 21 17 05](https://user-images.githubusercontent.com/2219074/161444341-7a53f2c9-7d3e-432e-af34-64a5331c41b9.png)
 
 ## Pupple feature
 Onze app matched ouderen met honden uit een asiel. Hiervoor hebben wij een aantal cards gemaakt met profielen van honden. Deze staan in de database, wij gebruiken daarvoor [MongoDB](https://www.mongodb.com/). Omdat wij ook werken met een template engine ([EJS](https://ejs.co/)), kunnen we het makkelijk ophalen. Naast wat andere code in de server-side is dit hoe we het ophalen:
