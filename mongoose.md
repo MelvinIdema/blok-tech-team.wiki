@@ -36,7 +36,7 @@ async function cards(req, res) {
 
 Dit is code uit ons groepsproject, waarbij wij een Mongoose schema hebben gebruikt. Het handige hiervan was dat we direct konden specificeren wat we op wilde halen met Mongoose. Hierbij konden we bijvoorbeeld met `const pupples = await Pupple.find({});` direct zoeken naar pupples in de database.
 
-## Queries
+## Queries 🗂️
 
 - `Model.deleteMany()`
 - `Model.deleteOne()`
