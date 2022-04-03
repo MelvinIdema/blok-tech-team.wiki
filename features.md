@@ -3,7 +3,7 @@
 ## User feature
 
 ## Pupple feature
-Onze app matched ouderen met honden uit een asiel. Hiervoor hebben wij een aantal cards gemaakt met profielen van honden. Deze staan in de database, wij gebruiken daarvoor [MongoDB](https://www.mongodb.com/). Omdat wij ook werken met een template engine ([EJS](https://ejs.co/)), kunnen we het makkelijk ophalen. Hier zie je hoe wij dit ophalen:
+Onze app matched ouderen met honden uit een asiel. Hiervoor hebben wij een aantal cards gemaakt met profielen van honden. Deze staan in de database, wij gebruiken daarvoor [MongoDB](https://www.mongodb.com/). Omdat wij ook werken met een template engine ([EJS](https://ejs.co/)), kunnen we het makkelijk ophalen. Naast wat andere code in de server-side is dit hoe we het ophalen:
 
 ![Schermafbeelding 2022-04-03 om 7 54 51 PM](https://user-images.githubusercontent.com/94179710/161441365-3ed9c60c-2558-4a2e-9cbf-574b52dba13d.png)
 
