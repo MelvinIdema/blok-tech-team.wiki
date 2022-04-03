@@ -41,7 +41,7 @@ Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit d
 
 Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Door bijvoorbeeld `Model.findOne()` aan te spreken vraag je in een schema een bepaalde query terug die je weer kan hergebruiken ergens anders.
   
-## Database structure
+## Database structure 📊
 
 Om onze database structuur aan te geven met een schema heb ik een model gemaakt met een structuur.
 
