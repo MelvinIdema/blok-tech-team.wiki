@@ -39,11 +39,11 @@ Door Mongoose toe te passen hoef je de await functie van hierboven om iets uit d
 - `Model.updateMany()`
 - `Model.updateOne()`
 
-Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Door bijvoorbeeld `Model.findOne()` aan te spreken vraag je in een schema een bepaalde query terug die je weer kan hergebruiken ergens anders.
+Dit zijn een aantal functies die je aan kan roepen om een mongoose query object terug te vragen. Hoewel deze functies er zijn hebben wij ze niet echt hergebruikt in ons project.
   
 ## Database structure 📊
 
-Om onze database structuur aan te geven met een schema heb ik een model gemaakt met een structuur.
+Om onze database structuur aan te geven heb ik een model gemaakt met de volgende structuur.
 
 ```
 const mongoose = require('mongoose');
@@ -64,7 +64,7 @@ const puppleSchema = new mongoose.Schema({
 module.exports = mongoose.model('Pupple', puppleSchema);
 ```
 
-Hierboven is een screenshot te zien van onze model met een schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. Ook hebben wij een `object` met een lon en lat die weer gebruik maakt van een `String`. Voor nu gebruiken wij alleen deze datatypes maar er zijn er nog veel meer die je kan gebruiken. 
+Hierboven is de code te zien van ons schema voor onze pupples. Met dit schema geven wij aan de database terug hoe de data eruit moet zien, waarbij de `String` en `Number` het type data is. Ook hebben wij een `object` met een lon en lat die weer gebruik maakt van een `String`. Voor nu gebruiken wij alleen deze datatypes maar er zijn er nog veel meer die je kan gebruiken. 
 
 Hieronder staan ze in een lijstje:
 
