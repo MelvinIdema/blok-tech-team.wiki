@@ -66,6 +66,9 @@ Is de clean CSS maar dan de JS variant. Dus ook hier wordt de Javascript zo comp
 
 Soms als je je code op elke browser wilt kunnen openen, heb je een speciale regel code nodig zodat het 'compatible' is met een bepaalde browser. Autoprefixer zorgt ervoor dat die specifieke regel code automatisch wordt toegevoegd voor elke browser. 
 
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/94362031/161528407-f7d3f26b-cf34-4c95-8889-afb91f1e266a.png">
+
+
 **We hebben uiteindelijk voor Gulp gekozen omdat een docent de tip gaf dat deze bundler erg vet is. We zijn de uitdaging uitgegaan en hebben Gulp toegepast in ons project!**
 
 **Author: Dana**
