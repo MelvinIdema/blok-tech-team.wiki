@@ -1,8 +1,7 @@
 # API 🗺
+Bij onze app wilde wij een map hebben waar de eenzame ouderen kunnen zien waar de asielhond zich bevindt. Dit is belangrijk omdat de ouderen hiermee kunnen beslissen of de afstand te doen is. Maar ook andersom, of het haalbaar is dat de asielhond naar de oudere komt. Aangezien Bram al een map in zijn concept had zitten leek het ons handig om dezelfde API te hergebruiken voor dit project.
 
-Voor ons concept wilden wij een map hebben waar de eenzame ouderen hun hond op zouden kunnen halen voor de playdate. Of juist andersom, zodat de hond naar de hun toe zou kunnen komen. Aangezien Bram al een map in zijn concept had zitten leek het ons handig om dezelfde API te hergebruiken voor dit project.
-
-## Leaflet
+## Leaflet 🍂
 
 ```
 /* eslint-disable */
